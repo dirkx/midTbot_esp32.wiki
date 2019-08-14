@@ -9,3 +9,9 @@ to...
 #define CPU_MAP_MIDTBOT // these are defined in cpu_map.h
 
 Follow the [compile instructions](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware).
+
+#### Memory
+
+As the standard ESP32 DevKits come with 4 Mbyte of memory - you will typically be required to select the large-app/minimal OTA memory layout. As otherwise you will get an error that the sketch is too large.
+
+
